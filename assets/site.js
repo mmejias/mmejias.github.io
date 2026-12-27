@@ -9,9 +9,10 @@
     });
   }
 
-  // Links to other websites open in a new tab. This covers every page, so links need no extra code.
+  // Links to other websites and to PDFs (such as the CV) open in a new tab. This covers every page, so links need no extra code.
   document.querySelectorAll('a[href]').forEach(a => {
-    if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
+    const external = /^https?:$/.test(a.protocol) && a.hostname !== location.hostname;
+    if (external || /\.pdf$/i.test(a.pathname)) {
       a.target = '_blank';
       a.rel = 'noopener';
     }
