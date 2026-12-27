@@ -27,12 +27,47 @@
     }));
   }
 
-  // Download button: appears once assets/cv.pdf exists.
-  const cv = document.querySelector('[data-cv]');
-  if (cv && location.protocol !== 'file:') {
-    fetch(cv.href, { method: 'HEAD' }).then(r => {
-      if (r.ok && /pdf/.test(r.headers.get('content-type') || '')) cv.hidden = false;
-    }).catch(() => {});
+  // Tabs. The address keeps the open tab, so links such as research.html#funding work.
+  const tablist = document.querySelector('.tabs');
+  if (tablist) {
+    const tabs = [...tablist.querySelectorAll('[role=tab]')];
+    const panelOf = tab => document.getElementById(tab.getAttribute('aria-controls'));
+    const select = tab => tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      panelOf(t).hidden = !on;
+    });
+    const open = tab => {
+      select(tab);
+      history.replaceState(null, '', '#' + tab.id.replace('tab-', ''));
+    };
+    // Opens the tab holding the section named in the address.
+    const fromHash = () => {
+      const target = location.hash && document.getElementById(location.hash.slice(1));
+      const tab = target && tabs.find(t => panelOf(t).contains(target));
+      if (!tab) return false;
+      select(tab);
+      target.scrollIntoView();
+      return true;
+    };
+    tabs.forEach(t => {
+      panelOf(t).setAttribute('role', 'tabpanel');
+      panelOf(t).setAttribute('aria-labelledby', t.id);
+      t.addEventListener('click', () => open(t));
+    });
+    tablist.addEventListener('keydown', e => {
+      const i = tabs.indexOf(e.target);
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (i < 0 || to === undefined) return;
+      e.preventDefault();
+      const tab = tabs[(to + tabs.length) % tabs.length];
+      open(tab);
+      tab.focus();
+    });
+    tablist.hidden = false;
+    if (!fromHash()) select(tabs[0]);
+    window.addEventListener('hashchange', fromHash);
   }
 
   // Publication filter

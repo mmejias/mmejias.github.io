@@ -16,208 +16,185 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap">
-    <a class="name" href="index.html">Marlon Mejias, Ph.D.</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="research.html" aria-current="page">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<script src="assets/nav.js"></script>
 
 <main id="main">
-<div class="page-head">
+<div class="page-head tabbed">
   <div class="wrap">
     <h1>Computing in the service of human development</h1>
-    <p class="lede">My research investigates how computational systems can be intentionally designed, governed, and evaluated to strengthen human capability, agency, autonomy, and development across the lifespan.</p>
+    <p class="lede">My research investigates how computational systems can be intentionally designed, governed, and evaluated to strengthen human capability, agency, autonomy, and development across the lifespan. It draws on human-computer interaction, artificial intelligence, persuasive technology, software engineering, developmental science, and sociotechnical systems. I have been PI or Co-PI on eight funded projects, with collaborative awards totaling more than $2.6 million.</p></p>
+    <!-- Tabs need JavaScript; without it they stay hidden and every section shows. -->
+    <div class="tabs" role="tablist" aria-label="Research" hidden>
+      <button type="button" role="tab" id="tab-thrusts" aria-controls="panel-thrusts">Research thrusts</button>
+      <button type="button" role="tab" id="tab-funding" aria-controls="panel-funding">Funded research</button>
+      <button type="button" role="tab" id="tab-people" aria-controls="panel-people">Doctoral researchers</button>
+    </div>
   </div>
 </div>
 
-<section class="sec tint">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Computational Human Development</h2>
-    </div>
-    <div>
-      <p>Computational Human Development (CHD) treats human development as an explicit objective of computational system design, rather than an incidental outcome of technological innovation. It draws on human-computer interaction, artificial intelligence, persuasive technology, software engineering, developmental science, and sociotechnical systems.</p>
-      <p>The work applies to education, workforce development, professional transitions, social computing, and lifelong development. Each contribution below is marked as published, forthcoming, or ongoing.</p>
-      <p>I co-lead the CHD Group at UNC Charlotte with Dr. Dale-Marie Wilson. <a href="https://comphumandev.org">Visit the CHD Group</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="architectures">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Computational Architectures for Human Development</h2>
-      <p>Structuring adaptive assistance, distributed feedback, and multi-agent systems around a person’s development.</p>
-    </div>
-    <div>
-      <ul class="list">
-        <li>
-          <h3>Distributed Feedback Systems</h3>
-          <p class="status">Published, 2026. Outstanding Paper Recognition, ACM SIGCSE Virtual</p>
-          <p>Feedback as computational and sociotechnical infrastructure.</p>
-          <p><a href="https://doi.org/10.1145/3795867.3830996">Read “Feedback as Infrastructure”</a></p>
-        </li>
-        <li>
-          <h3>Evidence-Aware Multi-Agent Systems</h3>
-          <p class="status">Ongoing research</p>
-          <p>Coordinating computational assistance using developmental evidence.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec rule" id="governance">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Governance and Interaction for Human Development</h2>
-      <p>Shaping how people and AI interact so that motivation, agency, autonomy, and belonging are supported.</p>
-    </div>
-    <div>
-      <ul class="list">
-        <li>
-          <h3>Feedback Governance</h3>
-          <p class="status">Accepted, SIGCSE Technical Symposium 2027</p>
-          <p>Designing and governing distributed developmental assistance.</p>
-        </li>
-        <li>
-          <h3>Developmental Ecosystems</h3>
-          <p class="status">In press, Journal of Computing Sciences in Colleges</p>
-          <p>Coordinating resources and relationships for human development.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec rule" id="assessment">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Computational Assessment of Human Development</h2>
-      <p>Measuring development over time, and telling assisted performance apart from independent capability.</p>
-    </div>
-    <div>
-      <ul class="list">
-        <li>
-          <h3>Developmental Retention</h3>
-          <p class="status">In press, book chapter, Springer Nature</p>
-          <p>Distinguishing assisted performance from independent capability.</p>
-          <figure class="fig inset">
-      <svg viewBox="0 0 480 330" role="img" aria-label="Two rising lines. Assisted performance runs above independent capability until assistance is withdrawn. Independent capability continues.">
-        <path fill="#EFEADD" d="M20 270C100 175 190 95 300 74V160C200 186 100 236 20 270Z"/>
-        <path fill="none" stroke="#DDD5C2" d="M20 20V290H460"/>
-        <path fill="none" stroke="#513553" stroke-width="1.5" stroke-dasharray="5 5" d="M20 270C100 175 190 95 300 74"/>
-        <path fill="none" stroke="#172D50" stroke-width="3" d="M20 270C100 236 200 186 300 160C355 146 410 136 460 130"/>
-        <path fill="none" stroke="#8A7238" d="M300 48V290"/>
-        <circle cx="300" cy="160" r="5" fill="#8C3039"/>
-        <text x="40" y="112">Assisted</text><text x="40" y="131">performance</text>
-        <text x="312" y="62">Assistance</text><text x="312" y="81">withdrawn</text>
-        <text class="k" x="312" y="182">Independent</text><text class="k" x="312" y="201">capability</text>
-        <text x="20" y="314">Development over time</text>
-      </svg>
-      <figcaption>Developmental retention separates what a person can do with assistance from what they can still do without it. Conceptual illustration, not data.</figcaption>
-    </figure>
-        </li>
-        <li>
-          <h3>Developmental Intent Alignment</h3>
-          <p class="status">Ongoing research</p>
-          <p>Evaluating computational assistance against developmental objectives.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec tint" id="funding">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Funded research</h2>
-      <p>PI or Co-PI on eight funded projects, with collaborative awards totaling more than $2.6 million.</p>
-    </div>
-    <div>
-      <ul class="list">
-        <li>
-          <h3>Preparing Teachers Regarding Ethical Reasoning in Computational Thinking</h3>
-          <p>NSF Robert Noyce Teacher Scholarship Program, award 2243403. Co-PI, 2023–2028. $1,199,168.</p>
-        </li>
-        <li>
-          <h3>Black Research Support Network: Studying Change By, With, and For Black Undergraduate Computer Science Faculty &amp; Students at Three Institutions</h3>
-          <p>NSF, award 2140867. Co-PI, 2022–2025. $769,149.</p>
-        </li>
-        <li>
-          <h3>Examining the Effects of Course Climate, Active Learning, and Intersectional Identities on Undergraduate Student Success in Computing</h3>
-          <p>NSF Improving Undergraduate STEM Education (IUSE), award 2111376. Co-PI, 2021–2024. $356,996.</p>
-        </li>
-        <li>
-          <h3>UNC Charlotte GenCyber: Promoting GenCyber with Middle and Secondary Teachers</h3>
-          <p>Department of Defense and National Security Agency. Co-PI on two awards, 2020–2021 and 2022–2024. $244,809.</p>
-        </li>
-        <li>
-          <h3>Culturally and Socially Relevant Research &amp; Black Undergraduate Students</h3>
-          <p>Google Research, exploreCSR. Co-PI on two awards, 2020–2021 and 2021–2022. $44,000.</p>
-        </li>
-        <li>
-          <h3>Peer and Near-Peer Mentors in an Immersive Introductory Data Structures Experience</h3>
-          <p>Google Research, Award for Inclusion Research. PI, 2020–2021. $20,000.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="people">
-  <div class="wrap row">
-    <div class="aside">
-      <h2>Doctoral researchers</h2>
-      <p>Students I advise. I also serve on five dissertation committees.</p>
-    </div>
-    <div>
-      <ul class="list">
-        <li>
-          <h3>Rest Johnson</h3>
-          <p class="status">Doctoral candidate</p>
-          <p>Evidence-aware multi-agent pathways for human development.</p>
-        </li>
-        <li>
-          <h3>Kenneth Fields</h3>
-          <p class="status">Doctoral student</p>
-          <p>Human-centered computing approaches for military-to-civilian information and communication technology transition.</p>
-        </li>
-        <li>
-          <h3>Luce-Melissa Kouaho, Ph.D.</h3>
-          <p class="status">Completed December 2025</p>
-          <p>Dissertation: “Empowering Black Women in Computing: Fostering Inclusion and Belonging through Virtual Communities.”</p>
-        </li>
-      </ul>
-      <p class="more"><a href="contact.html">Information for prospective doctoral students</a></p>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <p>Marlon Mejias, Ph.D.<br>University of North Carolina at Charlotte</p>
-    <ul>
-      <li><a href="https://scholar.google.com/citations?user=4Rbj_PYAAAAJ">Google Scholar</a></li>
-      <li><a href="https://orcid.org/0000-0001-8768-8108">ORCID</a></li>
-      <li><a href="https://www.researchgate.net/profile/Marlon-Mejias">ResearchGate</a></li>
-      <!-- LinkedIn: add your profile address, then remove these comment marks
-      <li><a href="https://www.linkedin.com/in/YOUR-NAME">LinkedIn</a></li>
-      -->
-      <li><a href="https://comphumandev.org">CHD Group</a></li>
+<div class="panel" id="panel-thrusts">
+<section class="sec tint" id="thrusts">
+  <div class="wrap stack">
+    <h2 class="tab-title">Research thrusts</h2>
+    <ul class="cols">
+      <li id="architectures">
+        <h3>Computational Architectures for Human Development</h3>
+        <p>Investigating evidence-aware multi-agent systems, distributed feedback infrastructure, longitudinal capability modeling, adaptive assistance, and computational representations of developmental objectives.</p>
+        <ul class="work">
+          <li>
+            <h4>Distributed Feedback Systems</h4>
+            <p class="status">Published, 2026. Outstanding Paper Recognition, ACM SIGCSE Virtual</p>
+            <p>Feedback as computational and sociotechnical infrastructure.</p>
+            <p><a href="https://doi.org/10.1145/3795867.3830996">Read “Feedback as Infrastructure”</a></p>
+          </li>
+          <li>
+            <h4>Evidence-Aware Multi-Agent Systems</h4>
+            <p class="status">Ongoing research</p>
+            <p>Coordinating computational assistance using developmental evidence.</p>
+          </li>
+        </ul>
+      </li>
+      <li id="governance">
+        <h3>Governance and Interaction for Human Development</h3>
+        <p>Investigating feedback governance, human–AI interaction, persuasive technology, developmental ecosystems, and recommendation mechanisms. This thrust examines how computational and sociotechnical interactions can support motivation, agency, autonomy, identity formation, belonging, and equitable participation.</p>
+        <ul class="work">
+          <li>
+            <h4>Feedback Governance</h4>
+            <p class="status">Accepted, SIGCSE Technical Symposium 2027</p>
+            <p>Designing and governing distributed developmental assistance.</p>
+          </li>
+          <li>
+            <h4>Developmental Ecosystems</h4>
+            <p class="status">In press, Journal of Computing Sciences in Colleges</p>
+            <p>Coordinating resources and relationships for human development.</p>
+          </li>
+        </ul>
+      </li>
+      <li id="assessment">
+        <h3>Computational Assessment of Human Development</h3>
+        <p>Developing computationally supported approaches to developmental measurement, developmental retention, self-evaluation, and self-regulation. This thrust emphasizes longitudinal assessment and the distinction between assisted performance and independent capability development.</p>
+        <ul class="work">
+          <li>
+            <h4>Developmental Retention</h4>
+            <p class="status">In press, book chapter, Springer Nature</p>
+            <p>Distinguishing assisted performance from independent capability.</p>
+          </li>
+          <li>
+            <h4>Developmental Intent Alignment</h4>
+            <p class="status">Ongoing research</p>
+            <p>Evaluating computational assistance against developmental objectives.</p>
+          </li>
+        </ul>
+      </li>
     </ul>
   </div>
-</footer>
+</section>
+
+<section class="sec" id="applications">
+  <div class="wrap stack">
+    <h2>Application areas</h2>
+    <ul class="areas">
+      <li>Education</li>
+      <li>Workforce development</li>
+      <li>Professional transitions</li>
+      <li>Social computing</li>
+      <li>Lifelong development</li>
+    </ul>
+    <p class="more">Emerging research directions: health promotion, behavioral change, and recovery support.</p>
+  </div>
+</section>
+
+</div>
+
+<div class="panel" id="panel-funding">
+<section class="sec tint" id="funding">
+  <div class="wrap stack">
+    <h2 class="tab-title">Funded research</h2>
+    <h3 class="fund-head">Submitted Proposals – Under Review (<strong>$425,000</strong>)</h3>
+    <ul class="work fund">
+      <li>
+        <h4>Community-Governed AI Feedback: Building Infrastructure for Learner Development</h4>
+        <p class="status">PI: Mejias, 10/21/2026</p>
+        <p>Humanity AI (<strong>$425,000</strong>)</p>
+      </li>
+    </ul>
+    <h3 class="fund-head">Funded Research Awards (<strong>$2,634,122</strong> in Collaborative Funding)</h3>
+    <ul class="work fund">
+      <li>
+        <h4>Preparing Teachers Regarding Ethical Reasoning in Computational Thinking</h4>
+        <p class="status">Co-PI: Mejias, 05/15/2023 – 04/30/2028</p>
+        <p>Robert Noyce Teacher Scholarship Program, NSF, Award Number: 2243403 (<strong>$1,199,168</strong>)</p>
+      </li>
+      <li>
+        <h4>Black Research Support Network: Studying Change By, With, and For Black Undergraduate Computer Science Faculty &amp; Students at Three Institutions</h4>
+        <p class="status">Co-PI: Mejias, 09/01/2022 – 06/30/2025</p>
+        <p>NSF, Award Number: 2140867 (<strong>$769,149</strong>)</p>
+      </li>
+      <li>
+        <h4>UNC Charlotte GenCyber: Promoting GenCyber with Middle and Secondary Teachers</h4>
+        <p class="status">Co-PI: Mejias, 04/01/2022 – 03/31/2024</p>
+        <p>2020 GenCyber Program, Department of Defense (DoD), National Security Agency (NSA) (<strong>$149,144</strong>)</p>
+      </li>
+      <li>
+        <h4>IUSE: Examining the Effects of Course Climate, Active Learning, and Intersectional Identities on Undergraduate Student Success in Computing</h4>
+        <p class="status">Co-PI: Mejias, 07/01/2021 – 12/30/2024</p>
+        <p>Improving Undergraduate STEM Education: Education and Human Resources (IUSE: EHR), NSF, Award Number: 2111376 (<strong>$356,996</strong>)</p>
+      </li>
+      <li>
+        <h4>Culturally and Socially Relevant Research &amp; Black Undergraduate Students (CSR &amp; US)</h4>
+        <p class="status">Co-PI: Mejias, 10/13/2021 – 08/15/2022</p>
+        <p>exploreCSR, Google Research (<strong>$29,000</strong>)</p>
+      </li>
+      <li>
+        <h4>UNC Charlotte GenCyber: Promoting GenCyber with Middle and Secondary Teachers</h4>
+        <p class="status">Co-PI: Mejias, 04/01/2020 – 03/31/2021</p>
+        <p>2020 GenCyber Program, Department of Defense (DoD), National Security Agency (NSA) (<strong>$95,665</strong>)</p>
+      </li>
+      <li>
+        <h4>Computer Science Research and Underrepresented Support (CSR &amp; US)</h4>
+        <p class="status">Co-PI: Mejias, 10/13/2020 – 08/15/2021</p>
+        <p>exploreCSR, Google Research (<strong>$15,000</strong>)</p>
+      </li>
+      <li>
+        <h4>Understanding How Peer and Near Peer Mentors co-Facilitating the Active Learning Process of Introductory Data Structures Within an Immersive Summer Experience Effected Rising Sophomore Computer Science Student Persistence and Preparedness for Careers in Silicon Valley</h4>
+        <p class="status">Collaboration – PI: Mejias, 10/13/2020 – 08/15/2021</p>
+        <p>2020 Award for Inclusion Research, Google Research (<strong>$20,000</strong>)</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</div>
+
+<div class="panel" id="panel-people">
+<section class="sec tint" id="people">
+  <div class="wrap stack">
+    <h2 class="tab-title">Doctoral researchers</h2>
+    <p class="intro">Students I advise. I also serve on five dissertation committees.</p>
+    <ul class="list">
+      <li>
+        <h3>Rest Johnson</h3>
+        <p class="status">Doctoral candidate</p>
+        <p>Evidence-aware multi-agent pathways for human development.</p>
+      </li>
+      <li>
+        <h3>Kenneth Fields</h3>
+        <p class="status">Doctoral student</p>
+        <p>Human-centered computing approaches for military-to-civilian information and communication technology transition.</p>
+      </li>
+      <li>
+        <h3>Luce-Melissa Kouaho, Ph.D.</h3>
+        <p class="status">Completed December 2025</p>
+        <p>Dissertation: “Empowering Black Women in Computing: Fostering Inclusion and Belonging through Virtual Communities.”</p>
+      </li>
+    </ul>
+    <p class="more"><a href="contact.html">Information for prospective doctoral students</a></p>
+  </div>
+</section>
+</div>
+</main>
+
+<script src="assets/footer.js"></script>
 <script src="assets/contact.js"></script>
 <script src="assets/site.js"></script>
 </body>
