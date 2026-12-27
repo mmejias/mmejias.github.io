@@ -160,6 +160,8 @@ a:hover{text-decoration-color:var(--tekhelet);text-decoration-thickness:2px}
 .pubs{display:grid;gap:1.6rem}
 .pubs h4,.sel h3{margin:0;font:400 1rem/1.6 var(--serif);color:var(--tekhelet)}
 .pubs p,.sel p{font-size:.9375rem;line-height:1.6;margin-top:.25rem}
+.sel p{max-width:none}
+.sel h3 a{text-decoration-color:var(--gold-deep)}
 .pubs a,.sel a{overflow-wrap:anywhere}
 .award{color:var(--scarlet);font-weight:600}
 
