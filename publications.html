@@ -28,50 +28,12 @@
 
 <section class="sec tint">
   <div class="wrap stack">
-    <h2>Selected publications</h2>
-    <p class="intro">Seven papers that trace the research agenda.</p>
-    <ul class="list sel">
-      <li>
-        <h3>Feedback as Infrastructure: Distributed Feedback Systems for Computing Education in the Age of Generative AI</h3>
-        <p>M. Mejias, O. Johnson, A. Olukeye, D.-M. Wilson, G. Washington, and S. Y. Tadimalla. ACM SIGCSE Virtual Global Computing Education Conference, pp. 302–308, 2026. <a href="https://doi.org/10.1145/3795867.3830996">doi.org/10.1145/3795867.3830996</a></p>
-        <p class="award">Outstanding Paper Recognition</p>
-      </li>
-      <li>
-        <h3>Feedback Governance in Distributed Feedback Systems: A Conceptual Framework for AI-Mediated Computing Education</h3>
-        <p>M. Mejias, D.-M. Wilson, J. Register, O. Johnson, A. Olukeye, E. Betties, S. Y. Tadimalla, and G. Washington. ACM SIGCSE Technical Symposium on Computer Science Education (SIGCSE TS), 2027. Accepted.</p>
-      </li>
-      <li>
-        <h3>Developmental Retention with AI in Education: Designing AI-Mediated Learning Partners for Human Development</h3>
-        <p>M. Mejias, O. Johnson, D.-M. Wilson, J. Register, E. Betties, J. Thompson, A. Mays, and L. Burge. AI in Education: Pedagogy, Ethics, and Society, Springer Nature. In press.</p>
-      </li>
-      <li>
-        <h3>Beyond Technical Development: Developmental Ecosystems for Professional Formation in Computing Education</h3>
-        <p>M. Mejias, O. Johnson, D.-M. Wilson, and G. Washington. Journal of Computing Sciences in Colleges, 2026. In press.</p>
-      </li>
-      <li>
-        <h3>Scaffolded and Culturally Relevant Python Learning with AI as a Socratic Partner in K–12 Computing</h3>
-        <p>M. Mejias, O. Johnson, A. Olukeye, L.-M. Kouaho, and V. Mack. Journal of Computing Sciences in Colleges, 41(10), pp. 102–111, 2026.</p>
-        <p class="award">Best Paper Award, CCSC Mid-South</p>
-      </li>
-      <li>
-        <h3>Transforming Perceptions of Black Achievement in Computing Research: A Multi-Institutional Intervention</h3>
-        <p>M. Mejias, D.-M. Wilson, E. Betties, O. Johnson, F. Stukes, G. Washington, and J. Marshall. Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT), pp. 167–175, 2025. <a href="https://doi.org/10.1145/3704637.3734773">doi.org/10.1145/3704637.3734773</a></p>
-        <p class="award">Best Paper Award</p>
-      </li>
-      <li>
-        <h3>Buddy, Not Crutch: Ethical Use of Zero-Shot Prompting with Public LLMs for Software Engineering Technical Interview Preparation</h3>
-        <p>M. Mejias, O. Johnson, A. Mays, L. Burge, and D.-M. Wilson. Congress in Computer Science, Computer Engineering and Applied Computing (CSCE), 2025. <a href="https://doi.org/10.1007/978-3-032-22202-2_16">doi.org/10.1007/978-3-032-22202-2_16</a></p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap stack">
-    <h2>All publications</h2>
+    <h2>Publications by year</h2>
     <p class="intro">Citations are listed on <a href="https://scholar.google.com/citations?user=4Rbj_PYAAAAJ">Google Scholar</a>.</p>
-    <div class="filters" role="group" aria-label="Filter by type" hidden>
-      <button class="btn" type="button" data-type="all" aria-pressed="true">All</button>
+    <!-- To add a paper to Selected, put data-selected inside its <li> tag, after data-type. -->
+    <div class="filters" role="group" aria-label="Filter publications" hidden>
+      <button class="btn" type="button" data-type="selected" aria-pressed="true">Selected</button>
+      <button class="btn" type="button" data-type="all" aria-pressed="false">All</button>
       <button class="btn" type="button" data-type="journal" aria-pressed="false">Journal articles</button>
       <button class="btn" type="button" data-type="conference" aria-pressed="false">Conference papers</button>
       <button class="btn" type="button" data-type="chapter" aria-pressed="false">Book chapters</button>
@@ -80,15 +42,15 @@
     <div class="year">
       <h3>Forthcoming</h3>
       <ul class="pubs">
-        <li data-type="conference">
+        <li data-type="conference" data-selected>
           <h4>Feedback Governance in Distributed Feedback Systems: A Conceptual Framework for AI-Mediated Computing Education</h4>
           <p>M. Mejias, D.-M. Wilson, J. Register, O. Johnson, A. Olukeye, E. Betties, S. Y. Tadimalla, and G. Washington. ACM SIGCSE Technical Symposium on Computer Science Education (SIGCSE TS), 2027. Accepted.</p>
         </li>
-        <li data-type="journal">
+        <li data-type="journal" data-selected>
           <h4>Beyond Technical Development: Developmental Ecosystems for Professional Formation in Computing Education</h4>
           <p>M. Mejias, O. Johnson, D.-M. Wilson, and G. Washington. Journal of Computing Sciences in Colleges, 2026. In press.</p>
         </li>
-        <li data-type="chapter">
+        <li data-type="chapter" data-selected>
           <h4>Developmental Retention with AI in Education: Designing AI-Mediated Learning Partners for Human Development</h4>
           <p>M. Mejias, O. Johnson, D.-M. Wilson, J. Register, E. Betties, J. Thompson, A. Mays, and L. Burge. AI in Education: Pedagogy, Ethics, and Society, Springer Nature. In press.</p>
         </li>
@@ -97,12 +59,12 @@
     <div class="year">
       <h3>2026</h3>
       <ul class="pubs">
-        <li data-type="conference">
+        <li data-type="conference" data-selected>
           <h4>Feedback as Infrastructure: Distributed Feedback Systems for Computing Education in the Age of Generative AI</h4>
           <p>M. Mejias, O. Johnson, A. Olukeye, D.-M. Wilson, G. Washington, and S. Y. Tadimalla. ACM SIGCSE Virtual Global Computing Education Conference, pp. 302–308. <a href="https://doi.org/10.1145/3795867.3830996">doi.org/10.1145/3795867.3830996</a></p>
           <p class="award">Outstanding Paper Recognition</p>
         </li>
-        <li data-type="journal">
+        <li data-type="journal" data-selected>
           <h4>Scaffolded and Culturally Relevant Python Learning with AI as a Socratic Partner in K–12 Computing</h4>
           <p>M. Mejias, O. Johnson, A. Olukeye, L.-M. Kouaho, and V. Mack. Journal of Computing Sciences in Colleges, 41(10), pp. 102–111.</p>
           <p class="award">Best Paper Award, CCSC Mid-South</p>
@@ -120,7 +82,7 @@
     <div class="year">
       <h3>2025</h3>
       <ul class="pubs">
-        <li data-type="conference">
+        <li data-type="conference" data-selected>
           <h4>Transforming Perceptions of Black Achievement in Computing Research: A Multi-Institutional Intervention</h4>
           <p>M. Mejias, D.-M. Wilson, E. Betties, O. Johnson, F. Stukes, G. Washington, and J. Marshall. Research on Equity and Sustained Participation in Engineering, Computing, and Technology (RESPECT), pp. 167–175. <a href="https://doi.org/10.1145/3704637.3734773">doi.org/10.1145/3704637.3734773</a></p>
           <p class="award">Best Paper Award</p>
@@ -130,7 +92,7 @@
           <p>C. Latulipe, A. Rosen, A. Rorrer, S. Y. Tadimalla, S. Nowrin, J. Fiore, M. Mejias, G. Kwatny, J. Payton, and M. L. Maher. 30th ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE), vol. 1, pp. 625–631.</p>
           <p class="award">Best Paper Award</p>
         </li>
-        <li data-type="conference">
+        <li data-type="conference" data-selected>
           <h4>Buddy, Not Crutch: Ethical Use of Zero-Shot Prompting with Public LLMs for Software Engineering Technical Interview Preparation</h4>
           <p>M. Mejias, O. Johnson, A. Mays, L. Burge, and D.-M. Wilson. Congress in Computer Science, Computer Engineering and Applied Computing (CSCE). <a href="https://doi.org/10.1007/978-3-032-22202-2_16">doi.org/10.1007/978-3-032-22202-2_16</a></p>
         </li>

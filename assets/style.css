@@ -133,7 +133,7 @@ a:hover{text-decoration-color:var(--tekhelet);text-decoration-thickness:2px}
 .filters .btn[aria-pressed=true]{background:var(--tekhelet);border-color:var(--tekhelet);color:var(--linen)}
 .year{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:0 1.5rem;border-top:1px solid var(--line);padding-block:1.75rem}
 .year>h3{font-size:1.0625rem}
-.pubs>li+li{margin-top:1.6rem}
+.pubs{display:grid;gap:1.6rem}
 .pubs h4,.sel h3{margin:0;font:400 1rem/1.6 var(--serif);color:var(--tekhelet)}
 .pubs p,.sel p{font-size:.9375rem;line-height:1.6;margin-top:.25rem}
 .pubs a,.sel a{overflow-wrap:anywhere}

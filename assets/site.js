@@ -70,17 +70,21 @@
     window.addEventListener('hashchange', fromHash);
   }
 
-  // Publication filter
+  // Publication filter. Opens on whichever button is marked aria-pressed="true" in the page.
   const bar = document.querySelector('.filters');
   if (bar) {
-    bar.hidden = false;
-    bar.addEventListener('click', e => {
-      const b = e.target.closest('button');
-      if (!b) return;
+    const show = b => {
       bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
       const t = b.dataset.type;
-      document.querySelectorAll('.pubs>li').forEach(li => { li.hidden = t !== 'all' && li.dataset.type !== t; });
+      const match = li => t === 'all' || (t === 'selected' ? 'selected' in li.dataset : li.dataset.type === t);
+      document.querySelectorAll('.pubs>li').forEach(li => { li.hidden = !match(li); });
       document.querySelectorAll('.year').forEach(y => { y.hidden = !y.querySelector('.pubs>li:not([hidden])'); });
+    };
+    bar.hidden = false;
+    show(bar.querySelector('[aria-pressed=true]'));
+    bar.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (b) show(b);
     });
   }
 
