@@ -19,16 +19,87 @@
 <script src="assets/nav.js"></script>
 
 <main id="main">
-<div class="page-head">
+<div class="page-head tabbed">
   <div class="wrap">
     <h1>Teaching that builds independent capability</h1>
     <p class="lede">I teach computing the way I study it: good support is measured by what students can do once it steps back.</p>
+    <!-- Tabs need JavaScript; without it they stay hidden and every section shows. -->
+    <div class="tabs many" role="tablist" aria-label="Teaching" hidden>
+      <button type="button" role="tab" id="tab-philosophy" aria-controls="panel-philosophy">Teaching philosophy</button>
+      <button type="button" role="tab" id="tab-innovation" aria-controls="panel-innovation">Teaching innovation</button>
+      <button type="button" role="tab" id="tab-courses" aria-controls="panel-courses">Courses</button>
+      <button type="button" role="tab" id="tab-k12" aria-controls="panel-k12">K–12 and teacher development</button>
+    </div>
   </div>
 </div>
 
+<div class="panel" id="panel-philosophy">
+<section class="sec tint" id="philosophy">
+  <div class="wrap stack prose">
+    <h2 class="tab-title">Teaching philosophy</h2>
+    <p class="lede"><strong>I teach students to reason through problems they haven’t seen before.</strong> Generative AI can now produce plausible code in seconds, so a working program no longer proves that its author understands it. My courses are built around one principle: assistance should expand what students can ultimately do on their own.</p>
+    <h2>How I teach</h2>
+    <p>Students trace algorithms, diagnose system failures, critique designs, and defend engineering tradeoffs. I provide structure early and withdraw it as their skills grow. Team projects are paired with code walkthroughs and individual explanations, so each student shows what they understand.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap stack prose">
+    <h2>Teaching with AI</h2>
+    <p>I match the use of AI to what students are there to learn. A tool that belongs in an advanced software engineering course may get in the way of someone writing their first loops.</p>
+    <p>In Fall 2026, I introduced <strong>Software Engineering Unplugged</strong> in ITSC 3155. Adapted from the Google Ventures Design Sprint, it has students sketch, critique, and prototype solutions before AI enters the process. They then build in sprints with Figma, GitHub, and AI-enabled development environments, and remain responsible for the correctness and rationale of their work. Students can also earn industry certificates in software engineering, Git and GitHub, Agile and Scrum, and AI fluency.</p>
+  </div>
+</section>
 <section class="sec tint">
+  <div class="wrap stack prose">
+    <h2>Staying current</h2>
+    <p>I keep learning the tools and practices my students will meet in the profession.</p>
+    <!-- To link a credential, wrap its name: <a href="CREDENTIAL-ADDRESS">Certificate name</a> -->
+    <div class="pair">
+      <div>
+        <h3>Generative AI and software engineering</h3>
+        <ul>
+          <li><strong>Generative AI Engineering Professional Certificate</strong>, IBM (<em>in progress</em>): a 16-course program covering deep learning, transformer-based language models, fine-tuning, and retrieval-augmented generation</li>
+          <li><strong><a href="https://www.coursera.org/account/accomplishments/specialization/QIWI7P6NQ2TC">Generative AI for Software Developers Specialization</a></strong>, IBM via Coursera (2026)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Teaching and learning</h3>
+        <ul>
+          <li><strong><a href="https://www.coursera.org/account/accomplishments/specialization/1LW5T6KHTBB9">Generative AI for Educators Specialization</a></strong>, IBM via Coursera (2025)</li>
+          <li><strong><a href="https://www.credly.com/badges/e67a6756-98af-46b8-9282-6e32d749e862/linked_in_profile">Essentials of Learning Technologies Certificate</a></strong>, UNC Charlotte (2024)</li>
+          <li><strong><a href="https://www.credly.com/badges/33f9d481-9a4f-4d33-85b6-6f78f82b7850">Essentials of Teaching and Learning Certificate</a></strong>, UNC Charlotte (2020)</li>
+          <li><strong><a href="https://www.credly.com/badges/14ccc1ff-facc-4039-aaf9-590c0e56ab0a">Applying the Quality Matters Rubric</a></strong>, Higher Education (2019)</li>
+        </ul>
+      </div>
+    </div>
+    <p>I am also one of 11 faculty representatives in the college’s <strong>AI Innovators Academy</strong>, which guides AI adoption across the College of Computing and Informatics.</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap stack prose">
+    <h2>Courses</h2>
+    <ul>
+      <li><strong>Software and systems:</strong> Software Engineering, Operating Systems and Networking</li>
+      <li><strong>Foundations:</strong> Introduction to Computer Science, Computer Science Principles, Data Structures and Algorithms</li>
+      <li><strong>Capstone:</strong> Senior Design, Senior Capstone</li>
+      <li><strong>Graduate:</strong> Foundations of Programming, a bridge course I developed for students from non-computing backgrounds</li>
+    </ul>
+    <p>I have taught in person and online, in classes of up to 120 students.</p>
+  </div>
+</section>
+<section class="sec tint">
+  <div class="wrap stack prose">
+    <h2>Mentorship</h2>
+    <p>I see mentorship as an extension of teaching: helping people ask better questions, weigh evidence, and find their own direction. I have supervised three doctoral students, including one who has completed her Ph.D., and mentored two GAANN Fellows as computing educators.</p>
+    <p class="closing">My goal is to help students become technically capable computer scientists who can also evaluate what their systems do to the people who rely on them.</p>
+  </div>
+</section>
+</div>
+
+<div class="panel" id="panel-innovation">
+<section class="sec tint" id="innovation">
   <div class="wrap stack">
-    <h2>Teaching innovation</h2>
+    <h2 class="tab-title">Teaching innovation</h2>
     <ul class="list">
       <li>
         <h3>Software Engineering Unplugged</h3>
@@ -46,9 +117,12 @@
   </div>
 </section>
 
-<section class="sec">
+</div>
+
+<div class="panel" id="panel-courses">
+<section class="sec tint" id="courses">
   <div class="wrap stack">
-    <h2>Courses at UNC Charlotte</h2>
+    <h2 class="tab-title">Courses at UNC Charlotte</h2>
     <p class="intro">Earlier teaching at Howard University spans computer science and business.</p>
     <dl class="facts">
       <div><dt>Current</dt><dd><ul><li>ITSC 3155, Software Engineering</li><li>ITSC 3146, Introduction to Operating Systems and Networking</li></ul></dd></div>
@@ -58,9 +132,12 @@
   </div>
 </section>
 
-<section class="sec rule">
+</div>
+
+<div class="panel" id="panel-k12">
+<section class="sec tint" id="k12">
   <div class="wrap stack">
-    <h2>K–12 and teacher development</h2>
+    <h2 class="tab-title">K–12 and teacher development</h2>
     <p class="intro">For teachers, schools, and districts.</p>
     <ul class="list">
       <li>
@@ -83,13 +160,14 @@
   </div>
 </section>
 
-<section class="sec tint">
+<section class="sec">
   <div class="wrap stack">
     <h2>Bring this work to your school</h2>
     <p>I work with teachers and administrators on professional development, classroom practice, and AI in education.</p>
     <div class="acts"><a class="btn main" href="contact.html">Discuss a workshop</a></div>
   </div>
 </section>
+</div>
 </main>
 
 <script src="assets/footer.js"></script>
