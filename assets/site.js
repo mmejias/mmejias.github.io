@@ -9,6 +9,14 @@
     });
   }
 
+  // Links to other websites open in a new tab. This covers every page, so links need no extra code.
+  document.querySelectorAll('a[href]').forEach(a => {
+    if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+
   // Homepage photographs: each appears once its file exists.
   const ready = (img, show) => {
     const go = () => { img.hidden = false; show(); };
