@@ -19,13 +19,20 @@
 <script src="assets/nav.js"></script>
 
 <main id="main">
-<div class="page-head">
+<div class="page-head tabbed">
   <div class="wrap">
     <h1>Contact and collaborate</h1>
+    <div class="tabs" role="tablist" aria-label="Contact and collaborate" hidden>
+      <button type="button" role="tab" id="tab-contact" aria-controls="panel-contact">Contact</button>
+      <button type="button" role="tab" id="tab-collaborate" aria-controls="panel-collaborate">Collaborate</button>
+    </div>
   </div>
 </div>
-<section class="sec tint">
+
+<div class="panel" id="panel-contact">
+<section class="sec tint" id="contact">
   <div class="wrap stack">
+    <h2 class="tab-title">Contact</h2>
     <dl class="facts">
       <div><dt>Email</dt><dd><a href="https://cci.charlotte.edu/directory/marlon-mejias/" data-mail="" data-show>See my UNC Charlotte page</a></dd></div>
       <div><dt>Department</dt><dd>Human-Centered Computing and Education<br>College of Computing and Informatics<br>University of North Carolina at Charlotte</dd></div>
@@ -36,7 +43,10 @@
     </dl>
   </div>
 </section>
-<section class="sec">
+</div>
+
+<div class="panel" id="panel-collaborate">
+<section class="sec tint" id="collaborate">
   <div class="wrap stack">
     <h2>Ways to work together</h2>
     <ul class="list">
@@ -73,7 +83,7 @@
     </ul>
   </div>
 </section>
-
+</div>
 </main>
 
 <script src="assets/footer.js"></script>
