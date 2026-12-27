@@ -82,12 +82,13 @@
   // Publication filter. Opens on whichever button is marked aria-pressed="true" in the page.
   const bar = document.querySelector('.filters');
   if (bar) {
+    const area = bar.closest('section');
     const show = b => {
       bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
       const t = b.dataset.type;
       const match = li => t === 'all' || (t === 'selected' ? 'selected' in li.dataset : li.dataset.type === t);
-      document.querySelectorAll('.pubs>li').forEach(li => { li.hidden = !match(li); });
-      document.querySelectorAll('.year').forEach(y => { y.hidden = !y.querySelector('.pubs>li:not([hidden])'); });
+      area.querySelectorAll('.pubs>li').forEach(li => { li.hidden = !match(li); });
+      area.querySelectorAll('.year').forEach(y => { y.hidden = !y.querySelector('.pubs>li:not([hidden])'); });
     };
     bar.hidden = false;
     show(bar.querySelector('[aria-pressed=true]'));
