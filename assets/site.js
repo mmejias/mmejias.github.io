@@ -9,14 +9,11 @@
     });
   }
 
-  // Homepage portrait and photographs: each appears once its file exists.
+  // Homepage photographs: each appears once its file exists.
   const ready = (img, show) => {
     const go = () => { img.hidden = false; show(); };
     if (img.complete && img.naturalWidth) go(); else img.addEventListener('load', go);
   };
-  const portrait = document.querySelector('.portrait');
-  if (portrait) ready(portrait, () => { document.querySelector('.hero .fig').hidden = true; });
-
   const practice = document.querySelector('.practice');
   if (practice) {
     const gal = practice.querySelector('.gal');
