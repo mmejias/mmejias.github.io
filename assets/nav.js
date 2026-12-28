@@ -4,7 +4,6 @@
   const links = [
     ['research.html', 'Research'],
     ['publications.html', 'Publications'],
-    ['assets/MMejias_CV.pdf', 'CV'],
     ['teaching.html', 'Teaching'],
     ['about.html', 'About'],
     ['contact.html', 'Contact'],
